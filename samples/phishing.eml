@@ -1,0 +1,53 @@
+Return-Path: <delivery@invoice-updates.biz>
+Received: from mx1.recipient.net (mx1.recipient.net [203.0.113.10])
+	by mail.recipient.net (Postfix) with ESMTPS id AA11BB22CC
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:02:40 -0400 (EDT)
+Received: from relay9.obfusc8.net (relay9.obfusc8.net [193.42.55.9])
+	by mx1.recipient.net (Postfix) with ESMTP id BB22CC33DD
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:02:35 -0400 (EDT)
+Received: from relay8.obfusc8.net (relay8.obfusc8.net [193.42.55.8])
+	by relay9.obfusc8.net (Postfix) with ESMTP id CC33DD44EE
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:02:31 -0400 (EDT)
+Received: from relay7.obfusc8.net (relay7.obfusc8.net [193.42.55.7])
+	by relay8.obfusc8.net (Postfix) with ESMTP id DD44EE55FF
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:02:26 -0400 (EDT)
+Received: from relay6.obfusc8.net (relay6.obfusc8.net [193.42.55.6])
+	by relay7.obfusc8.net (Postfix) with ESMTP id EE55FF6600
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:02:22 -0400 (EDT)
+Received: from relay5.obfusc8.net (relay5.obfusc8.net [193.42.55.5])
+	by relay6.obfusc8.net (Postfix) with ESMTP id FF66007711
+	for <bob@recipient.net>; Wed, 08 Jul 2026 09:59:00 -0400 (EDT)
+Received: from relay4.obfusc8.net (relay4.obfusc8.net [193.42.55.4])
+	by relay5.obfusc8.net (Postfix) with ESMTP id 0077118822
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:01:55 -0400 (EDT)
+Received: from relay3.obfusc8.net (relay3.obfusc8.net [193.42.55.3])
+	by relay4.obfusc8.net (Postfix) with ESMTP id 1188229933
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:01:50 -0400 (EDT)
+Received: from relay2.obfusc8.net (relay2.obfusc8.net [193.42.55.2])
+	by relay3.obfusc8.net (Postfix) with ESMTP id 229933AA44
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:01:44 -0400 (EDT)
+Received: from sender.invoice-updates.biz (sender.invoice-updates.biz [193.42.55.1])
+	by relay2.obfusc8.net (Postfix) with ESMTP id 33AA44BB55
+	for <bob@recipient.net>; Wed, 08 Jul 2026 06:01:40 -0400 (EDT)
+Authentication-Results: mx1.recipient.net;
+	spf=softfail (mx1.recipient.net: transitioning domain of delivery@invoice-updates.biz does not designate 193.42.55.1 as permitted sender) smtp.mailfrom=delivery@invoice-updates.biz;
+	dkim=fail (bad signature) header.d=invoice-updates.biz header.s=default;
+	dmarc=fail (p=none dis=none) header.from=billing-department.com
+Received-SPF: SoftFail (mx1.recipient.net: transitioning domain of delivery@invoice-updates.biz does not designate 193.42.55.1 as permitted sender) client-ip=193.42.55.1;
+From: "Accounts Payable" <invoices@billing-department.com>
+To: "Bob Recipient" <bob@recipient.net>
+Reply-To: "Payments" <wire-transfer@secure-payments-portal.info>
+Subject: OVERDUE INVOICE #INV-88213 - immediate payment required
+Date: Wed, 08 Jul 2026 06:01:38 -0400
+Message-ID: <88213.payment.request@obfusc8.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-Mailer: SendBlaster 4
+
+Dear Bob,
+
+Our records show invoice #INV-88213 is now overdue. To avoid a late
+penalty, please remit payment via wire transfer using the updated banking
+details. Reply to this message to receive the wire instructions.
+
+Accounts Payable

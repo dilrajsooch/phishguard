@@ -1,0 +1,29 @@
+Return-Path: <bounce@mailer-blast.ru>
+Received: from mx1.recipient.net (mx1.recipient.net [203.0.113.10])
+	by mail.recipient.net (Postfix) with ESMTPS id 9F8E7D6C5B
+	for <alice@recipient.net>; Wed, 08 Jul 2026 03:41:22 -0400 (EDT)
+Received: from unknown (host-45-133-1-99.mailer-blast.ru [45.133.1.99])
+	by mx1.recipient.net (Postfix) with ESMTP id 8E7D6C5B4A
+	for <alice@recipient.net>; Wed, 08 Jul 2026 03:41:20 -0400 (EDT)
+Authentication-Results: mx1.recipient.net;
+	spf=fail (mx1.recipient.net: domain of bounce@mailer-blast.ru does not designate 45.133.1.99 as permitted sender) smtp.mailfrom=bounce@mailer-blast.ru;
+	dkim=none;
+	dmarc=fail (p=none dis=none) header.from=paypal.com
+Received-SPF: Fail (mx1.recipient.net: domain of bounce@mailer-blast.ru does not designate 45.133.1.99 as permitted sender) client-ip=45.133.1.99;
+From: "PayPal Service support@paypal.com" <security-alert@paypa1-secure.com>
+To: "Alice Recipient" <alice@recipient.net>
+Reply-To: <recover@mailer-blast.ru>
+Subject: Your account has been limited - verify now
+Date: Wed, 08 Jul 2026 03:41:18 -0400
+Message-ID: <randomid-9931827@paypa1-secure.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-Mailer: PHPMailer 6.1 (mass mailer)
+
+Dear Customer,
+
+We detected unusual activity on your account. Your access has been
+temporarily limited. Please verify your identity immediately to restore
+full access.
+
+PayPal Security Team

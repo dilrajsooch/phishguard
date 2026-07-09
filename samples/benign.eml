@@ -1,0 +1,35 @@
+Return-Path: <no-reply@acme-corp.com>
+Received: from mx1.recipient.net (mx1.recipient.net [203.0.113.10])
+	by mail.recipient.net (Postfix) with ESMTPS id 4A1B2C3D4E
+	for <alice@recipient.net>; Wed, 08 Jul 2026 09:15:07 -0400 (EDT)
+Received: from smtp-out.acme-corp.com (smtp-out.acme-corp.com [198.51.100.25])
+	by mx1.recipient.net (Postfix) with ESMTPS id 3B2C1D0E9F
+	for <alice@recipient.net>; Wed, 08 Jul 2026 09:15:05 -0400 (EDT)
+Received: from mail.acme-corp.com (mail.acme-corp.com [198.51.100.24])
+	by smtp-out.acme-corp.com (Postfix) with ESMTP id 1A2B3C4D5E
+	for <alice@recipient.net>; Wed, 08 Jul 2026 09:15:03 -0400 (EDT)
+Authentication-Results: mx1.recipient.net;
+	spf=pass (mx1.recipient.net: domain of no-reply@acme-corp.com designates 198.51.100.25 as permitted sender) smtp.mailfrom=no-reply@acme-corp.com;
+	dkim=pass header.d=acme-corp.com header.s=selector1;
+	dmarc=pass (p=reject sp=reject dis=none) header.from=acme-corp.com
+Received-SPF: Pass (mx1.recipient.net: domain of no-reply@acme-corp.com designates 198.51.100.25 as permitted sender) client-ip=198.51.100.25;
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=acme-corp.com; s=selector1;
+	h=from:to:subject:date:message-id; bh=abcdEFGH1234567890abcdEFGH1234567890abcd=;
+	b=Xk9pQ2rLmN8vT7yUwZ1aB3cD4eF5gH6iJ7kL8mN9oP0qR1sT2uV3wX4yZ5==
+From: "Acme Corp Billing" <no-reply@acme-corp.com>
+To: "Alice Recipient" <alice@recipient.net>
+Reply-To: "Acme Support" <support@acme-corp.com>
+Subject: Your July invoice is ready
+Date: Wed, 08 Jul 2026 09:15:02 -0400
+Message-ID: <20260708131502.1A2B3C4D5E@mail.acme-corp.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-Mailer: Acme Billing Platform 4.2
+
+Hello Alice,
+
+Your invoice for July 2026 is now available in your account portal.
+No action is required if your payment method is up to date.
+
+Thank you,
+Acme Corp Billing Team
